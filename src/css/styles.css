@@ -16,3 +16,69 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+
+/* Загальні стилі сторінки */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Інпут і кнопка в одному рядку */
+#datetime-picker {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 220px;
+  margin-right: 10px; /* кнопка справа */
+}
+
+button[data-start] {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[data-start]:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+button[data-start]:hover:enabled {
+  background-color: #0056b3;
+}
+
+/* Таймер */
+.timer {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.label {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #666;
+  letter-spacing: 1px;
+}
